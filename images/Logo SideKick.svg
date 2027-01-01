@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="300" viewBox="0 0 1500 300">
+<svg x="0" y="0" width="600" height="300" viewBox="0 0 600 300" fill="none">
+  <defs>
+    <mask id="diamond-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="600">
+      <rect width="600" height="600" fill="white"/>
+      <polygon points="0,550 550,0 650,0 0,650" fill="black"/>
+    </mask>
+  </defs>
+  <g transform="matrix(1, 0, 0, 0.5, 0, 0)">
+    <g fill="none" stroke="#666666" stroke-width="25" stroke-linecap="round" stroke-linejoin="round">
+      <g mask="url(#diamond-cut)">
+        <path d="M-100 -130 L700 670"/>
+        <path d="M-100 -70 L700 730"/>
+      </g>
+      <path d="M-100 670 L700 -130"/>
+      <path d="M-100 730 L700 -70"/>
+    </g>
+    <g fill="none" stroke="#666666" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <g>
+        <path d="M255 225 C135 140 217.5 22.5 300 22.5 C382.5 22.5 465 140 345 225"/>
+        <path d="M45 15 C110 55 117.5 85 190 53 C230 35 260 5 300 5 C340 5 370 35 410 53 C482.5 85 490 55 555 15"/>
+      </g>
+      <g transform="rotate(90 300 300)">
+        <path d="M255 225 C135 140 217.5 22.5 300 22.5 C382.5 22.5 465 140 345 225"/>
+        <path d="M45 15 C110 55 117.5 85 190 53 C230 35 260 5 300 5 C340 5 370 35 410 53 C482.5 85 490 55 555 15"/>
+      </g>
+      <g transform="rotate(180 300 300)">
+        <path d="M255 225 C135 140 217.5 22.5 300 22.5 C382.5 22.5 465 140 345 225"/>
+        <path d="M45 15 C110 55 117.5 85 190 53 C230 35 260 5 300 5 C340 5 370 35 410 53 C482.5 85 490 55 555 15"/>
+      </g>
+      <g transform="rotate(270 300 300)">
+        <path d="M255 225 C135 140 217.5 22.5 300 22.5 C382.5 22.5 465 140 345 225"/>
+        <path d="M45 15 C110 55 117.5 85 190 53 C230 35 260 5 300 5 C340 5 370 35 410 53 C482.5 85 490 55 555 15"/>
+      </g>
+    </g>
+  </g>
+</svg>
+<g fill="#111" font-family="Optima, Optima Nova, sans-serif" font-style="italic" font-weight="400">
+<text x="640" y="137" textLength="825" lengthAdjust="spacingAndGlyphs"><tspan font-size="155">S</tspan><tspan font-size="112">IDE</tspan><tspan font-size="155">K</tspan><tspan font-size="112">ICK</tspan></text>
+<text x="650" y="280" textLength="815" lengthAdjust="spacingAndGlyphs"><tspan font-size="105">P</tspan><tspan font-size="78">ROJECT </tspan><tspan font-size="105">S</tspan><tspan font-size="78">UPPORT</tspan></text>
+</g></svg>
